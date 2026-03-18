@@ -180,7 +180,7 @@ export default function Home() {
           <SectionLabel title='Contact' />
           <p>Connect with our team for your next Web3 project.</p>
           <div className='item contact-item'>
-            <p>Email: contact@gaudianlabs.io</p>
+            <p>Email: contact@gaudianlabs.com</p>
           </div>
         </section>
       </main>
