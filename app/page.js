@@ -105,7 +105,6 @@ export default function Home() {
 
       <main className='container'>
         <section className='hero'>
-          <span className='badge'>The Next Chapter with ACTIV8 Lab</span>
           <p className='lead'>We are a full stack Web3 solutions provider with a reach throughout the Asia Pacific region.</p>
           <h1>Activate your alpha.</h1>
           <p className='lead'>
